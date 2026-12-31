@@ -73,15 +73,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ── Ops bullet items ───────────────────────
-  document.querySelectorAll('.ops-bullet-trigger').forEach(trigger => {
-    trigger.addEventListener('click', () => {
-      const item   = trigger.closest('.ops-bullet-item');
-      const isOpen = item.classList.contains('open');
-      item.closest('ul').querySelectorAll('.ops-bullet-item')
-          .forEach(i => i.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
-    });
-  });
-
 });

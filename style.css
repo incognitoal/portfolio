@@ -758,3 +758,34 @@ footer {
 .panel-gallery-grid { columns: 3 220px; column-gap: 12px; }
 .panel-gallery-grid img { width: 100%; display: block; margin: 0 0 12px; break-inside: avoid; background: var(--off-white); }
 @media (max-width: 480px) { .panel-gallery-grid { columns: 2 140px; } }
+
+
+/* ============================================
+   REVISIONS — grouping, full-photo cards, cleaner grids
+   ============================================ */
+.group-label {
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mid-gray);
+  padding: 36px 0 10px;
+  border-bottom: 1px solid var(--black);
+}
+.group-label:first-child { padding-top: 12px; }
+
+/* Favorite Projects: every photo shown in full, no cropping, no gray frame */
+.projects-grid { background: none; gap: 56px 32px; align-items: start; }
+.project-item, .project-item:hover { background: none; cursor: default; }
+.project-img { aspect-ratio: auto; background: var(--off-white); display: block; }
+.project-img img { display: block; width: 100%; height: auto; object-fit: contain; }
+.project-item:hover .project-img img { transform: none; }
+.project-img-placeholder { display: block; padding: 90px 0; text-align: center; }
+.project-info { padding: 18px 0 0; }
+
+/* Press: no gray frame, hairline cells */
+.press-grid { background: none; gap: 0; }
+.press-item { border-top: 1px solid var(--light-gray); }
+.press-item:hover { background: none; }
+.press-item:hover .press-logo img { filter: none; opacity: 1; }
